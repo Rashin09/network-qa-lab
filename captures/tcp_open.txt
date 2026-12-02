@@ -1,0 +1,6 @@
+12:43:53.873054 IP 192.13.1.3.60938 > 172.16.18.2.9000: Flags [S], seq 3254406331, win 64240, options [mss 1460,sackOK,TS val 4138640794 ecr 0,nop,wscale 7], length 0
+12:43:53.876963 IP 172.16.18.2.9000 > 192.13.1.3.60938: Flags [S.], seq 4053344025, ack 3254406332, win 65160, options [mss 1460,sackOK,TS val 3550532911 ecr 4138640794,nop,wscale 7], length 0
+12:43:53.877211 IP 192.13.1.3.60938 > 172.16.18.2.9000: Flags [.], ack 1, win 502, options [nop,nop,TS val 4138640798 ecr 3550532911], length 0
+12:43:53.877422 IP 192.13.1.3.60938 > 172.16.18.2.9000: Flags [F.], seq 1, ack 1, win 502, options [nop,nop,TS val 4138640798 ecr 3550532911], length 0
+12:43:53.880101 IP 172.16.18.2.9000 > 192.13.1.3.60938: Flags [F.], seq 1, ack 2, win 510, options [nop,nop,TS val 3550532914 ecr 4138640798], length 0
+12:43:53.880326 IP 192.13.1.3.60938 > 172.16.18.2.9000: Flags [.], ack 2, win 502, options [nop,nop,TS val 4138640801 ecr 3550532914], length 0
