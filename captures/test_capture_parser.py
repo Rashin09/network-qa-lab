@@ -28,6 +28,7 @@ def test_handshake_status():
     assert (handshake_complete(tcp_open_packets))
     assert not (handshake_complete(tcp_blocked_packets))
 def test_empty_handshake_status():
+    assert handshake_complete([]) is  False 
 def test_dns_result():
     dns_reply= dns_questions(dns_text)
    
