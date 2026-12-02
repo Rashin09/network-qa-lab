@@ -1,0 +1,17 @@
+[
+    {
+        "id": "r1",
+        "simulated": true,
+        "answer": "The server sees 172.16.13.2 because the sub NSE applies source NAT"
+    },
+    {
+        "id": "r2",
+        "simulated": true,
+        "answer": "The server sees 172.16.13.9 because the sub NSE applies source NAT"
+    },
+    {
+        "id": "r3",
+        "simulated": true,
+        "answer": "The client 192.18.1.4 is translated to 172.16.13.2 and the DNS server is 10.0.0.53"
+    }
+]

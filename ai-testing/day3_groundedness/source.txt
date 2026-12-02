@@ -1,0 +1,3 @@
+The client 192.18.1.4 sits behind the sub NSE.
+The sub NSE WAN address is 172.16.13.2 and it applies source NAT in postrouting.
+The server 172.16.18.2 sees the source address 172.16.13.2 and never sees 192.18.1.4 on the wire.pwd
