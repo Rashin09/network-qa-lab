@@ -1,0 +1,8 @@
+[
+  {"name": "wan1", "status": "up", "latency_ms": 1.3, "loss_percent": 0},
+  {"name": "wan2", "status": "up", "latency_ms": 101, "loss_percent": 0},
+  {"name": "wan3", "status": "up", "latency_ms": 1.2, "loss_percent": 5},
+  {"name": "wan4", "status": "down", "latency_ms": 1.3, "loss_percent": 0},
+  {"name": "wan5", "status": "up", "loss_percent": 0},
+  {"name": "wan6", "status": "up", "latency_ms": "fast", "loss_percent": 0}
+]
